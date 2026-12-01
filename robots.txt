@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saboorejaz201273.github.io/heavy-transport-system/sitemap.xml
